@@ -92,5 +92,5 @@ _Comparse_ library are described in the Literate CoffeeScript
 
 * [Example parsers](examples)
 
-* [Parser](https://gitlab.labs.nic.cz/labs/yang-tools/wikis/coffee_parser)
-  for [YANG](http://tools.ietf.org/html/rfc6020) data modelling language.
+* [Parser](https://github.com/llhotka/yang-coffee)
+  for [YANG](http://tools.ietf.org/html/rfc7950) data modelling language.

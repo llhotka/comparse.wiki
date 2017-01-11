@@ -2,9 +2,10 @@ Example Parsers
 ===============
 
 The _Comparse_ distributions includes several
-[examples](https://gitlab.labs.nic.cz/llhotka/comparse/tree/master/examples)
-of simple parsers written in [Literate CoffeeScript](http://coffeescript.org/#literate "Literate
-Coffeescript"). They can be directly run by the `coffee` interpreter.
+[examples](https://github.com/llhotka/comparse/tree/master/examples)
+of simple parsers written in
+[Literate CoffeeScript](http://coffeescript.org/#literate).
+They can be run directly by the `coffee` interpreter.
 
 Here are the formatted sources:
 
