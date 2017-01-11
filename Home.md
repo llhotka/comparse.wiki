@@ -88,8 +88,6 @@ Other parser combinators and predefined parsers provided by the
 _Comparse_ library are described in the Literate CoffeeScript
 [source](comparse).
 
-* [README – licence, installation etc.](README)
-
 * [Annotated source code](comparse) 
 
 * [Example parsers](examples)
